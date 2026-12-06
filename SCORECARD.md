@@ -1,10 +1,10 @@
 ## Live Settled Performance (Strictly Pre-Outcome Intervals)
 
-- **Last updated (Sydney):** `2026-12-07 09:34 AEDT`
+- **Last updated (Sydney):** `2026-12-07 10:04 AEDT`
 - **Settled pre-outcome intervals:** `119`
 - **Cumulative Gross Cashflow:** NEM PricePredict `A$49,712.87` vs AEMO Baseline `A$52,702.40` (**-2,989.53**)
 - **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$48,869.91` vs AEMO Baseline `A$51,699.30` (**-2,829.39**)
-- **Mark-to-Market Net P&L (incl. SoC inventory):** NEM PricePredict `A$41,679.81` (`284.5 MWh`) vs AEMO Baseline `A$39,659.87` (`230.7 MWh`) (**+2,019.94**)
+- **Mark-to-Market Net P&L (incl. SoC inventory):** NEM PricePredict `A$41,679.81` (`346.0 MWh`) vs AEMO Baseline `A$39,984.25` (`278.2 MWh`) (**+1,695.56**)
 
 | Region | AEMO P5MIN MAE (A$/MWh) | NEM PricePredict MAE (A$/MWh) | Error Reduction |
 |---|---:|---:|---:|
