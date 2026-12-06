@@ -1,6 +1,6 @@
 ## Live Settled Performance (Strictly Pre-Outcome Intervals)
 
-- **Last updated (Sydney):** `2026-12-06 22:03 AEDT`
+- **Last updated (Sydney):** `2026-12-06 22:04 AEDT`
 - **Settled pre-outcome intervals:** `4`
 - **Cumulative Gross Cashflow:** NEM PricePredict `A$19,205.16` vs AEMO Baseline `A$12,729.36` (**+6,475.80**)
 - **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$19,038.49` vs AEMO Baseline `A$12,621.02` (**+6,417.47**)
