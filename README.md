@@ -23,19 +23,19 @@ Every forecast is published **~3 minutes before the 5-minute dispatch interval b
 
 ## Live Settled Performance (Strictly Pre-Outcome Intervals)
 
-- **Last updated (Sydney):** `2026-12-07 06:38 AEDT`
-- **Settled pre-outcome intervals:** `97`
-- **Cumulative Gross Cashflow:** NEM PricePredict `A$56,183.16` vs AEMO Baseline `A$51,156.82` (**+5,026.34**)
-- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$55,529.41` vs AEMO Baseline `A$50,313.86` (**+5,215.55**)
-- **Mark-to-Market Net P&L (incl. SoC inventory):** NEM PricePredict `A$25,387.86` (`87.2 MWh`) vs AEMO Baseline `A$20,441.00` (`108.5 MWh`) (**+4,946.86**)
+- **Last updated (Sydney):** `2026-12-07 07:04 AEDT`
+- **Settled pre-outcome intervals:** `102`
+- **Cumulative Gross Cashflow:** NEM PricePredict `A$56,112.88` vs AEMO Baseline `A$53,743.50` (**+2,369.38**)
+- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$55,452.05` vs AEMO Baseline `A$52,843.87` (**+2,608.18**)
+- **Mark-to-Market Net P&L (incl. SoC inventory):** NEM PricePredict `A$38,812.78` (`118.0 MWh`) vs AEMO Baseline `A$35,125.71` (`98.5 MWh`) (**+3,687.07**)
 
 | Region | AEMO P5MIN MAE (A$/MWh) | NEM PricePredict MAE (A$/MWh) | Error Reduction |
 |---|---:|---:|---:|
-| NSW1 | 9.77 | 5.40 | -44.7% |
-| QLD1 | 7.34 | 5.24 | -28.6% |
-| SA1 | 56.07 | 14.25 | -74.6% |
-| TAS1 | 13.51 | 5.23 | -61.3% |
-| VIC1 | 14.69 | 5.11 | -65.2% |
+| NSW1 | 10.59 | 5.49 | -48.1% |
+| QLD1 | 7.79 | 5.31 | -31.9% |
+| SA1 | 55.09 | 13.75 | -75.0% |
+| TAS1 | 12.90 | 5.06 | -60.8% |
+| VIC1 | 14.37 | 5.03 | -65.0% |
 
 ---
 
