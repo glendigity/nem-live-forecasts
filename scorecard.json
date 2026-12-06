@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-06T12:04:06.512017+00:00",
-  "n_pre_outcome_settled": 16,
-  "n_receipts": 18,
-  "champ_cash": 53215.4784,
-  "aemo_cash": 44712.8069,
-  "champ_net": 52763.892084,
-  "aemo_net": 44335.163025
+  "updated_utc": "2026-12-06T12:34:06.296770+00:00",
+  "n_pre_outcome_settled": 22,
+  "n_receipts": 24,
+  "champ_cash": 53275.9341,
+  "aemo_cash": 44761.1357,
+  "champ_net": 52815.485672999996,
+  "aemo_net": 44366.825159
 }
