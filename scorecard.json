@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-07T00:04:05.803439+00:00",
+  "updated_utc": "2026-12-07T00:34:06.022303+00:00",
   "n_pre_outcome_settled": 119,
-  "n_receipts": 154,
+  "n_receipts": 160,
   "champ_cash": 49712.8651,
   "aemo_cash": 52702.397000000004,
   "champ_net": 48869.908433000004,
   "aemo_net": 51699.299097,
-  "champ_net_mtm": 42004.18406475925,
-  "aemo_net_mtm": 38830.422014467265,
-  "champ_soc_mwh": 412.4110732807676,
+  "champ_net_mtm": 42328.55837058167,
+  "aemo_net_mtm": 39479.170626112114,
+  "champ_soc_mwh": 411.95913482697875,
   "aemo_soc_mwh": 365.8614125405142
 }
