@@ -1,0 +1,127 @@
+{
+  "actions": {
+    "aemo": {
+      "NSW1": {
+        "d0_mwh": 0.0,
+        "g0_mwh": 0.0
+      },
+      "QLD1": {
+        "d0_mwh": 0.0,
+        "g0_mwh": 0.0
+      },
+      "SA1": {
+        "d0_mwh": 8.333333,
+        "g0_mwh": 0.0
+      },
+      "TAS1": {
+        "d0_mwh": 0.0,
+        "g0_mwh": 8.333333
+      },
+      "VIC1": {
+        "d0_mwh": 0.0,
+        "g0_mwh": 8.333333
+      }
+    },
+    "champ": {
+      "NSW1": {
+        "d0_mwh": 8.333333,
+        "g0_mwh": 0.0
+      },
+      "QLD1": {
+        "d0_mwh": 8.333333,
+        "g0_mwh": 0.0
+      },
+      "SA1": {
+        "d0_mwh": 8.333333,
+        "g0_mwh": 0.0
+      },
+      "TAS1": {
+        "d0_mwh": 0.0,
+        "g0_mwh": 8.333333
+      },
+      "VIC1": {
+        "d0_mwh": 0.0,
+        "g0_mwh": 8.333333
+      }
+    }
+  },
+  "aemo_p5_rrp": {
+    "NSW1": 129.65,
+    "QLD1": 160.44,
+    "SA1": 244.471,
+    "TAS1": 20.24,
+    "VIC1": 20.562
+  },
+  "champ_p5_q10_q50_q90": {
+    "NSW1": [
+      119.236,
+      136.675,
+      157.096
+    ],
+    "QLD1": [
+      156.695,
+      166.409,
+      178.243
+    ],
+    "SA1": [
+      68.198,
+      184.453,
+      265.702
+    ],
+    "TAS1": [
+      17.336,
+      20.708,
+      30.681
+    ],
+    "VIC1": [
+      2.038,
+      12.947,
+      35.672
+    ]
+  },
+  "champ_p5_qm": {
+    "NSW1": 137.134,
+    "QLD1": 166.728,
+    "SA1": 175.452,
+    "TAS1": 21.85,
+    "VIC1": 15.303
+  },
+  "elapsed_s": 19.35,
+  "input_parity_version": 2,
+  "lead_seconds_before_start": -17,
+  "model": "NEM PricePredict v1",
+  "model_sha256": "79f702b4461f0c61ea250b668c6d82be274aa422e2edb7179cf2845aa165cc27",
+  "receipt_sha256": "5db2742a94252702184da8d02373839452f27262f7a6d8c1873960440ba27a11",
+  "schema": "nem-pricepredict-seal-v2",
+  "sealed_sydney": "2026-12-07T20:55:17.971364+11:00",
+  "sealed_utc": "2026-12-07T09:55:17.971364+00:00",
+  "soc_before": {
+    "aemo": {
+      "NSW1": 100.0,
+      "QLD1": 107.68295371441074,
+      "SA1": 115.36590742882149,
+      "TAS1": 115.36590742882149,
+      "VIC1": 115.36590742882149
+    },
+    "champ": {
+      "NSW1": 81.92246184844532,
+      "QLD1": 81.92246184844532,
+      "SA1": 115.36590742882149,
+      "TAS1": 115.36590742882149,
+      "VIC1": 115.36590742882149
+    }
+  },
+  "source_files": {
+    "has_rev_3h_30m": true,
+    "p5min": "PUBLIC_P5MIN_202612071955_20261207195040.zip",
+    "predispatchis": "PUBLIC_PREDISPATCHIS_202612071930_20261207190211.zip",
+    "valid_err1h_slots_30m": 48,
+    "valid_hh_slots_30m": 48,
+    "valid_hist_slots": 12
+  },
+  "strictly_pre_outcome": false,
+  "target_interval_end_sydney": "2026-12-07T21:00:00+11:00",
+  "target_interval_start_utc": "2026-12-07T09:55:00+00:00",
+  "target_ts": 1796637600,
+  "tsr_file": "receipts/20261207/seal-20261207-2100.tsr"
+}
