@@ -1,10 +1,10 @@
 {
   "schema": "nem-pricepredict-seal-v3",
   "input_parity_version": 3,
-  "updated_utc": "2026-12-08T02:04:06.093280+00:00",
+  "updated_utc": "2026-12-08T02:24:55.443108+00:00",
   "n_pre_outcome_settled": 25,
   "n_legacy_pre_outcome_settled": 284,
-  "n_receipts": 424,
+  "n_receipts": 428,
   "champ_cash": 6551.2324,
   "aemo_cash": 4369.4302,
   "champ_fcas": 110.9629,

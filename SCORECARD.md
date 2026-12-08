@@ -1,6 +1,6 @@
 ## Live Settled Performance (`nem-pricepredict-seal-v3`, Real AEMO 10-Band NEMDE Clearing)
 
-- **Last updated (Sydney):** `2026-12-08 13:04 AEDT`
+- **Last updated (Sydney):** `2026-12-08 13:24 AEDT`
 - **Active schema:** `nem-pricepredict-seal-v3` (`NEM PricePredict v2 Unified`, `aemo-10band-nemde`)
 - **Settled pre-outcome intervals (`nem-pricepredict-seal-v3`):** `25`
 - **Cumulative Gross Cashflow:** NEM PricePredict `A$6,551.23` vs AEMO Baseline `A$4,369.43` (**+2,181.80**)
