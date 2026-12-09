@@ -1,18 +1,18 @@
 ## Live Settled Performance (`nem-pricepredict-seal-v3`, Real AEMO 10-Band NEMDE Clearing)
 
-- **Last updated (Sydney):** `2026-12-09 14:04 AEDT`
+- **Last updated (Sydney):** `2026-12-09 14:34 AEDT`
 - **Active schema:** `nem-pricepredict-seal-v3` (`NEM PricePredict v2 Unified`, `aemo-10band-nemde`)
-- **Settled pre-outcome intervals (`nem-pricepredict-seal-v3`):** `313`
-- **Cumulative Gross Cashflow:** NEM PricePredict `A$110,843.25` vs AEMO Baseline `A$91,165.34` (**+19,677.91**)
-- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$108,166.25` vs AEMO Baseline `A$88,852.55` (**+19,313.70**)
-- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$2,438.37` vs AEMO Baseline `A$2,800.82` (**-362.45**)
-- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$110,675.66` (`543.1 MWh`) vs AEMO Baseline `A$86,377.31` (`597.8 MWh`) (**+24,298.35**)
+- **Settled pre-outcome intervals (`nem-pricepredict-seal-v3`):** `319`
+- **Cumulative Gross Cashflow:** NEM PricePredict `A$116,234.86` vs AEMO Baseline `A$95,990.99` (**+20,243.88**)
+- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$113,471.32` vs AEMO Baseline `A$93,644.66` (**+19,826.66**)
+- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$2,466.32` vs AEMO Baseline `A$2,831.46` (**-365.14**)
+- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$116,149.65` (`606.1 MWh`) vs AEMO Baseline `A$90,681.48` (`612.0 MWh`) (**+25,468.17**)
 - **Archived prior-schema (`v1`/`v2`) intervals (not pooled above):** `284`
 
 | Region | AEMO P5MIN MAE (A$/MWh) | NEM PricePredict MAE (A$/MWh) | Error Reduction |
 |---|---:|---:|---:|
-| NSW1 | 9.88 | 9.15 | -7.4% |
-| QLD1 | 8.49 | 7.10 | -16.4% |
-| SA1 | 13.07 | 9.53 | -27.1% |
-| TAS1 | 13.95 | 10.19 | -27.0% |
-| VIC1 | 14.54 | 10.19 | -29.9% |
+| NSW1 | 9.81 | 9.05 | -7.7% |
+| QLD1 | 8.81 | 7.37 | -16.4% |
+| SA1 | 14.85 | 10.85 | -26.9% |
+| TAS1 | 13.71 | 10.02 | -26.9% |
+| VIC1 | 14.31 | 10.03 | -29.9% |
