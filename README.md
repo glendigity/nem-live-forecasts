@@ -25,22 +25,22 @@ Every forecast is published **~3 minutes before the 5-minute dispatch interval b
 
 ## Live Settled Performance (`nem-pricepredict-seal-v3`, Real AEMO 10-Band NEMDE Clearing)
 
-- **Last updated (Sydney):** `2026-12-10 15:34 AEDT`
+- **Last updated (Sydney):** `2026-12-10 16:04 AEDT`
 - **Active schema:** `nem-pricepredict-seal-v3` (`NEM PricePredict v2 Unified`, `aemo-10band-nemde`)
-- **Settled pre-outcome intervals (`nem-pricepredict-seal-v3`):** `618`
-- **Cumulative Gross Cashflow:** NEM PricePredict `A$177,627.67` vs AEMO Baseline `A$165,412.48` (**+12,215.19**)
-- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$172,828.91` vs AEMO Baseline `A$161,323.05` (**+11,505.86**)
-- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$4,762.44` vs AEMO Baseline `A$5,315.09` (**-552.65**)
-- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$186,671.30` (`725.0 MWh`) vs AEMO Baseline `A$170,639.65` (`662.0 MWh`) (**+16,031.65**)
+- **Settled pre-outcome intervals (`nem-pricepredict-seal-v3`):** `624`
+- **Cumulative Gross Cashflow:** NEM PricePredict `A$178,791.99` vs AEMO Baseline `A$165,688.08` (**+13,103.91**)
+- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$173,930.98` vs AEMO Baseline `A$161,523.66` (**+12,407.32**)
+- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$4,864.80` vs AEMO Baseline `A$5,414.29` (**-549.49**)
+- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$190,300.06` (`748.9 MWh`) vs AEMO Baseline `A$174,394.28` (`697.7 MWh`) (**+15,905.77**)
 - **Archived prior-schema (`v1`/`v2`) intervals (not pooled above):** `284`
 
 | Region | AEMO P5MIN MAE (A$/MWh) | NEM PricePredict MAE (A$/MWh) | Error Reduction |
 |---|---:|---:|---:|
-| NSW1 | 10.45 | 9.93 | -4.9% |
-| QLD1 | 10.00 | 8.26 | -17.4% |
-| SA1 | 27.93 | 17.52 | -37.3% |
-| TAS1 | 11.91 | 9.22 | -22.6% |
-| VIC1 | 11.80 | 9.91 | -16.1% |
+| NSW1 | 10.91 | 10.34 | -5.3% |
+| QLD1 | 10.48 | 8.64 | -17.5% |
+| SA1 | 27.68 | 17.37 | -37.3% |
+| TAS1 | 11.93 | 9.25 | -22.4% |
+| VIC1 | 12.17 | 10.13 | -16.7% |
 
 ---
 
