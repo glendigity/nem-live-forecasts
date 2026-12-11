@@ -1,18 +1,18 @@
 ## Live Settled Performance (Continuous Real AEMO 10-Band NEMDE Track Record)
 
-- **Last updated (Sydney):** `2026-12-12 01:04 AEDT`
+- **Last updated (Sydney):** `2026-12-12 01:34 AEDT`
 - **Active schema:** `nem-pricepredict-seal-v4` (`NEM PricePredict v4 Unified Rolling`, `aemo-10band-nemde-move1-efcas`)
-- **Settled pre-outcome 10-band intervals:** `1018` (`v3`: 825 · `v4`: 193)
-- **Cumulative Gross Cashflow:** NEM PricePredict `A$397,688.62` vs AEMO Baseline `A$292,410.88` (**+105,277.75**)
-- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$389,330.17` vs AEMO Baseline `A$284,423.56` (**+104,906.62**)
-- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$9,178.02` vs AEMO Baseline `A$10,020.30` (**-842.28**)
-- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$367,084.91` (`282.6 MWh`) vs AEMO Baseline `A$288,647.55` (`475.1 MWh`) (**+78,437.36**)
+- **Settled pre-outcome 10-band intervals:** `1024` (`v3`: 825 · `v4`: 199)
+- **Cumulative Gross Cashflow:** NEM PricePredict `A$405,373.65` vs AEMO Baseline `A$302,730.14` (**+102,643.52**)
+- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$396,965.21` vs AEMO Baseline `A$294,676.15` (**+102,289.05**)
+- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$9,212.20` vs AEMO Baseline `A$10,077.28` (**-865.08**)
+- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$368,191.68` (`228.4 MWh`) vs AEMO Baseline `A$290,724.65` (`402.8 MWh`) (**+77,467.03**)
 - **Archived pre-10-band (`v1`/`v2`) intervals (not pooled above):** `284`
 
 | Region | AEMO P5MIN MAE (A$/MWh) | NEM PricePredict MAE (A$/MWh) | Error Reduction |
 |---|---:|---:|---:|
-| NSW1 | 13.51 | 11.83 | -12.4% |
-| QLD1 | 14.13 | 11.12 | -21.3% |
-| SA1 | 25.06 | 16.90 | -32.6% |
-| TAS1 | 13.31 | 10.44 | -21.5% |
-| VIC1 | 17.33 | 13.00 | -25.0% |
+| NSW1 | 13.52 | 11.89 | -12.1% |
+| QLD1 | 14.15 | 11.17 | -21.0% |
+| SA1 | 25.00 | 16.89 | -32.4% |
+| TAS1 | 13.44 | 10.52 | -21.7% |
+| VIC1 | 17.46 | 13.08 | -25.1% |
