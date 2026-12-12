@@ -1,0 +1,71 @@
+{
+  "schema": "nem-pricepredict-seal-v4",
+  "target_ts": 1797114300,
+  "target_interval_end_sydney": "2026-12-13T09:25:00+11:00",
+  "strictly_pre_outcome": true,
+  "receipt_sha256": "945b1bc6fc78897be2f695563193646fbc8514bc3e487934315c558a5b242ce4",
+  "settled_utc": "2026-12-12T22:27:09.033992+00:00",
+  "champ_cash": 0.0,
+  "aemo_cash": 0.0,
+  "champ_fcas": 19.3948,
+  "aemo_fcas": 19.3931,
+  "champ_mwh": 0.0,
+  "aemo_mwh": 0.0,
+  "regions": {
+    "NSW1": {
+      "act_rrp": 77.64702,
+      "aemo_err": 6.477019999999996,
+      "champ_err": 4.171019999999999,
+      "champ_cash": 0.0,
+      "aemo_cash": 0.0,
+      "champ_fcas": 13.4699,
+      "aemo_fcas": 13.4682,
+      "champ_g_mwh": 0.0,
+      "champ_d_mwh": 0.0
+    },
+    "QLD1": {
+      "act_rrp": 70.76,
+      "aemo_err": 7.858000000000004,
+      "champ_err": 5.63900000000001,
+      "champ_cash": 0.0,
+      "aemo_cash": 0.0,
+      "champ_fcas": 5.6054,
+      "aemo_fcas": 5.6054,
+      "champ_g_mwh": 0.0,
+      "champ_d_mwh": 0.0
+    },
+    "SA1": {
+      "act_rrp": 87.80197,
+      "aemo_err": 20.981970000000004,
+      "champ_err": 11.596969999999999,
+      "champ_cash": 0.0,
+      "aemo_cash": 0.0,
+      "champ_fcas": 0.0256,
+      "aemo_fcas": 0.0256,
+      "champ_g_mwh": 0.0,
+      "champ_d_mwh": 0.0
+    },
+    "TAS1": {
+      "act_rrp": 86.43735,
+      "aemo_err": 10.233350000000002,
+      "champ_err": 9.408349999999999,
+      "champ_cash": 0.0,
+      "aemo_cash": 0.0,
+      "champ_fcas": 0.2604,
+      "aemo_fcas": 0.2604,
+      "champ_g_mwh": 0.0,
+      "champ_d_mwh": 0.0
+    },
+    "VIC1": {
+      "act_rrp": 81.17236,
+      "aemo_err": 10.071359999999999,
+      "champ_err": 8.790359999999993,
+      "champ_cash": 0.0,
+      "aemo_cash": 0.0,
+      "champ_fcas": 0.0335,
+      "aemo_fcas": 0.0335,
+      "champ_g_mwh": 0.0,
+      "champ_d_mwh": 0.0
+    }
+  }
+}
