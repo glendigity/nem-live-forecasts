@@ -1,6 +1,6 @@
 ## Live Settled Performance (Continuous Real AEMO 10-Band NEMDE Track Record)
 
-- **Last updated (Sydney):** `2026-12-16 19:04 AEDT`
+- **Last updated (Sydney):** `2026-12-16 19:10 AEDT`
 - **Active schema:** `nem-pricepredict-seal-v4` (`NEM PricePredict v4 Unified Rolling`, `aemo-10band-nemde-move1-efcas`)
 - **Settled pre-outcome 10-band intervals:** `2024` (`v3`: 825 · `v4`: 1199)
 - **Cumulative Gross Cashflow:** NEM PricePredict `A$1,063,650.83` vs AEMO Baseline `A$906,992.49` (**+156,658.35**)
