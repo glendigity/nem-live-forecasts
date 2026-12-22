@@ -8,18 +8,18 @@ Every forecast is published **~3 minutes before the 5-minute dispatch interval b
 
 ## Next 5-Minute Dispatch Interval (Live Pre-Outcome)
 
-- **Interval Ending (Sydney):** `2026-12-22T14:50:00+11:00`
-- **Published (Sydney):** `2026-12-22T14:42:39.953938+11:00` (**`+141s`** before interval start)
-- **SHA-256 Digest:** `354f1f35bb5f2df848ba73c0a55f2cddd095451cd757fcdaadcfbafe64d369d4`
-- **DigiCert Timestamp Proof:** `receipts/20261222/seal-20261222-1450.tsr`
+- **Interval Ending (Sydney):** `2026-12-22T14:55:00+11:00`
+- **Published (Sydney):** `2026-12-22T14:47:13.996382+11:00` (**`+167s`** before interval start)
+- **SHA-256 Digest:** `3d66533b6c02252490c2e234258866fd707c1a2581346365ed182604f6098cd8`
+- **DigiCert Timestamp Proof:** `receipts/20261222/seal-20261222-1455.tsr`
 
 | Region | AEMO P5MIN (A$/MWh) | NEM PricePredict (A$/MWh) | 10% / 50% / 90% Range | Benchmark Dispatch (MW) | AEMO Baseline (MW) |
 |---|---:|---:|---|---:|---:|
-| **NSW1** | 100.05 | **100.62** | 85.8 / 101.3 / 113.4 | +0.0 MW | +0.0 MW |
-| **QLD1** | 92.53 | **95.39** | 84.0 / 95.4 / 107.0 | +0.0 MW | +0.0 MW |
-| **SA1** | 134.26 | **147.85** | 81.5 / 147.0 / 222.2 | -100.0 MW | -100.0 MW |
-| **TAS1** | 25.18 | **42.41** | 15.7 / 35.5 / 93.3 | -100.0 MW | -100.0 MW |
-| **VIC1** | 23.86 | **49.18** | 7.8 / 43.7 / 106.7 | +0.0 MW | -100.0 MW |
+| **NSW1** | 100.05 | **102.01** | 88.5 / 102.4 / 114.6 | +0.0 MW | +0.0 MW |
+| **QLD1** | 92.52 | **96.19** | 85.0 / 96.0 / 108.1 | +0.0 MW | +0.0 MW |
+| **SA1** | 129.00 | **137.17** | 70.6 / 137.6 / 207.3 | -100.0 MW | -100.0 MW |
+| **TAS1** | 29.20 | **55.78** | 22.1 / 50.3 / 109.5 | +0.0 MW | -100.0 MW |
+| **VIC1** | 15.00 | **63.41** | 10.6 / 50.0 / 157.3 | -100.0 MW | -100.0 MW |
 
 ---
 
