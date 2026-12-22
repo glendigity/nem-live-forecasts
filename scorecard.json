@@ -1,18 +1,18 @@
 {
   "schema": "nem-pricepredict-seal-v5",
   "input_parity_version": 5,
-  "updated_utc": "2026-12-22T17:04:07.130110+00:00",
-  "n_pre_outcome_settled": 3797,
+  "updated_utc": "2026-12-22T17:34:08.105999+00:00",
+  "n_pre_outcome_settled": 3803,
   "n_legacy_pre_outcome_settled": 284,
-  "n_receipts": 4214,
+  "n_receipts": 4220,
   "champ_cash": 1834012.103,
-  "aemo_cash": 1539179.5968,
-  "champ_fcas": 43741.4045,
-  "aemo_fcas": 49799.1287,
+  "aemo_cash": 1540115.7499,
+  "champ_fcas": 43873.9229,
+  "aemo_fcas": 49935.612,
   "champ_net": 1805176.8131169998,
-  "aemo_net": 1510455.864105,
-  "champ_net_mtm": 1809659.9605451527,
-  "aemo_net_mtm": 1527435.1880187967,
+  "aemo_net": 1511377.850539,
+  "champ_net_mtm": 1813268.435138823,
+  "aemo_net_mtm": 1530399.1785241677,
   "champ_soc_mwh": 28.05465253176252,
-  "aemo_soc_mwh": 103.07643583359841
+  "aemo_soc_mwh": 87.71052840477692
 }
