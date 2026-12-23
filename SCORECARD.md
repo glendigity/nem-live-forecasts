@@ -1,19 +1,19 @@
 ## Live Settled Performance (Continuous Real AEMO 10-Band NEMDE Track Record)
 
-- **Last updated (Sydney):** `2026-12-23 16:04 AEDT`
+- **Last updated (Sydney):** `2026-12-23 16:34 AEDT`
 - **Active schema:** `nem-pricepredict-seal-v5` (`NEM PricePredict v5 Unified Rolling`, `aemo-10band-nemde-move1-efcas`)
 - **Continuity note:** `v4 → v5` carries SoC forward continuously (0 reset); the historical `v3 → v4` cutover on `2026-12-11 08:50 AEDT` reset both arms to `500 MWh` (`−A$3,345` net mark adjustment when reconciled chronologically via `paired/inventory_ledger.py`).
-- **Settled pre-outcome 10-band intervals:** `3935` (`v3`: 825 · `v4`: 1516 · `v5`: 1594)
-- **Cumulative Gross Cashflow:** NEM PricePredict `A$1,822,631.94` vs AEMO Baseline `A$1,532,070.87` (**+290,561.07**)
-- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$1,792,828.49` vs AEMO Baseline `A$1,502,482.33` (**+290,346.16**)
-- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$44,622.22` vs AEMO Baseline `A$50,702.77` (**-6,080.55**)
-- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$1,847,009.58` (`574.9 MWh`) vs AEMO Baseline `A$1,557,975.74` (`486.1 MWh`) (**+289,033.84**)
+- **Settled pre-outcome 10-band intervals:** `3941` (`v3`: 825 · `v4`: 1516 · `v5`: 1600)
+- **Cumulative Gross Cashflow:** NEM PricePredict `A$1,822,947.49` vs AEMO Baseline `A$1,532,212.66` (**+290,734.82**)
+- **Cumulative Net (after A$1/MWh slippage):** NEM PricePredict `A$1,793,067.57` vs AEMO Baseline `A$1,502,549.12` (**+290,518.44**)
+- **10-Service FCAS Co-Opt Net (25% Market Depth):** NEM PricePredict `A$44,664.64` vs AEMO Baseline `A$50,746.97` (**-6,082.33**)
+- **Mark-to-Market Net P&L (Energy + FCAS + SoC inventory):** NEM PricePredict `A$1,840,780.74` (`612.0 MWh`) vs AEMO Baseline `A$1,554,760.85` (`538.5 MWh`) (**+286,019.90**)
 - **Archived pre-10-band (`v1`/`v2`) intervals (not pooled above):** `284`
 
 | Region | AEMO P5MIN MAE (A$/MWh) | NEM PricePredict MAE (A$/MWh) | Error Reduction |
 |---|---:|---:|---:|
-| NSW1 | 13.67 | 10.01 | -26.8% |
-| QLD1 | 11.74 | 8.74 | -25.5% |
-| SA1 | 34.02 | 28.06 | -17.5% |
-| TAS1 | 17.91 | 13.84 | -22.7% |
-| VIC1 | 26.54 | 18.94 | -28.6% |
+| NSW1 | 13.72 | 10.05 | -26.7% |
+| QLD1 | 11.77 | 8.77 | -25.5% |
+| SA1 | 33.99 | 28.04 | -17.5% |
+| TAS1 | 17.92 | 13.85 | -22.7% |
+| VIC1 | 26.52 | 18.94 | -28.6% |
